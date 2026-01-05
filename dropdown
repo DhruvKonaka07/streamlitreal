@@ -1,0 +1,8 @@
+import streamlit as st
+option = st.selectbox(
+    'Choose your Letter:',
+    ('A', 'B', 'C', 'D', 'E'),
+    index=0
+)
+
+st.write('Letter '+option)
